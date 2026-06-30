@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Short Course — Entrepreneurship: Culture-Based Innovation &amp; ASEAN Market Insight</title>
+  <meta name="description" content="A 5-day international short course at Universitas Indonesia on culture-based innovation, ASEAN market insight, and entrepreneurship. June 28 – July 2, 2026. Credit transfer available." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #ffc20e;
+      --gold-deep: #f0a500;
+      --ink: #15202b;
+      --ink-soft: #3a4754;
+      --teal: #0f5e63;
+      --teal-deep: #0a3f43;
+      --cream: #fffaf0;
+      --paper: #ffffff;
+      --line: #ece6d8;
+      --shadow: 0 18px 50px -22px rgba(15, 32, 43, .35);
+      --radius: 20px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.12; font-weight: 600; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(1140px, 92vw); margin-inline: auto; }
+    section { padding: clamp(56px, 9vw, 110px) 0; }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 18px;
+    }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--gold-deep); display: inline-block; }
+
+    /* ---------- NAV ---------- */
+    header.nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 250, 240, .82);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -.01em; }
+    .brand .mark {
+      width: 40px; height: 40px; border-radius: 11px; flex: none;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+      display: grid; place-items: center; color: var(--ink);
+      font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.15rem;
+      box-shadow: 0 6px 16px -6px var(--gold-deep);
+    }
+    .brand small { display: block; font-weight: 500; font-size: .72rem; color: var(--ink-soft); letter-spacing: .02em; }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { font-size: .92rem; font-weight: 500; color: var(--ink-soft); transition: color .2s; }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-weight: 700; font-size: .92rem; padding: 12px 22px; border-radius: 999px;
+      transition: transform .18s ease, box-shadow .18s ease, background .2s;
+      cursor: pointer; border: 0; white-space: nowrap;
+    }
+    .btn-primary { background: var(--ink); color: #fff; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -12px rgba(21,32,43,.6); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold-deep)); color: var(--ink); }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -10px var(--gold-deep); }
+    .btn-ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+    .btn-ghost:hover { background: var(--ink); color: #fff; }
+    @media (max-width: 820px) { .nav-links a:not(.btn) { display: none; } }
+
+    /* ---------- HERO ---------- */
+    .hero { position: relative; overflow: hidden; padding-top: clamp(48px, 7vw, 84px); }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; z-index: -2;
+      background:
+        radial-gradient(60% 50% at 85% 0%, rgba(255,194,14,.28), transparent 60%),
+        radial-gradient(55% 60% at 5% 100%, rgba(15,94,99,.14), transparent 60%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 56px; align-items: center; }
+    .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); letter-spacing: -.015em; }
+    .hero h1 em { font-style: italic; color: var(--teal); }
+    .hero p.lede { font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--ink-soft); margin: 22px 0 30px; max-width: 38ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
+      padding: 8px 15px; font-size: .85rem; font-weight: 600; color: var(--ink-soft);
+    }
+    .pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold-deep); }
+
+    /* hero card */
+    .hero-card {
+      background: var(--ink); color: #fff; border-radius: var(--radius);
+      padding: 34px 32px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+    }
+    .hero-card::after {
+      content: ""; position: absolute; top: -40px; right: -40px; width: 160px; height: 160px;
+      background: radial-gradient(circle, rgba(255,194,14,.5), transparent 70%);
+    }
+    .hero-card .kicker { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+    .hero-card h3 { font-size: 1.5rem; margin: 6px 0 22px; color: #fff; }
+    .fact { display: flex; gap: 14px; padding: 15px 0; border-top: 1px solid rgba(255,255,255,.12); }
+    .fact:first-of-type { border-top: 0; }
+    .fact .ico { font-size: 1.25rem; flex: none; width: 26px; text-align: center; }
+    .fact b { display: block; font-size: .98rem; font-weight: 700; }
+    .fact span { font-size: .85rem; color: rgba(255,255,255,.66); }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } .hero p.lede { max-width: none; } }
+
+    /* ---------- MARQUEE STRIP ---------- */
+    .strip { background: var(--ink); color: rgba(255,255,255,.85); padding: 16px 0; overflow: hidden; }
+    .strip .wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 38px; font-weight: 600; font-size: .9rem; }
+    .strip span { display: inline-flex; align-items: center; gap: 10px; }
+    .strip span::before { content: "✦"; color: var(--gold); }
+
+    /* ---------- SECTION HEADINGS ---------- */
+    .sec-head { max-width: 60ch; margin-bottom: 48px; }
+    .sec-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); letter-spacing: -.01em; }
+    .sec-head p { color: var(--ink-soft); margin-top: 14px; font-size: 1.06rem; }
+
+    /* ---------- HIGHLIGHTS ---------- */
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 30px 28px; transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .card .emoji { font-size: 1.9rem; }
+    .card h3 { font-size: 1.25rem; margin: 16px 0 8px; }
+    .card p { color: var(--ink-soft); font-size: .96rem; }
+    @media (max-width: 820px) { .cards { grid-template-columns: 1fr; } }
+
+    /* ---------- CURRICULUM ---------- */
+    .curriculum { background: var(--teal-deep); color: #eaf3f2; }
+    .curriculum .eyebrow { color: var(--gold); }
+    .curriculum .sec-head h2 { color: #fff; }
+    .curriculum .sec-head p { color: rgba(234,243,242,.72); }
+    .topics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .topic {
+      display: flex; gap: 16px; align-items: flex-start;
+      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 16px; padding: 22px 24px;
+    }
+    .topic .num { font-family: 'Fraunces', serif; font-size: 1.5rem; color: var(--gold); flex: none; }
+    .topic b { font-size: 1.08rem; }
+    .topic p { color: rgba(234,243,242,.7); font-size: .92rem; margin-top: 4px; }
+    @media (max-width: 720px) { .topics { grid-template-columns: 1fr; } }
+
+    /* ---------- SCHEDULE ---------- */
+    .timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .day {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+      padding: 24px 20px; position: relative;
+    }
+    .day .tag { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-deep); }
+    .day .date { font-family: 'Fraunces', serif; font-size: 1.15rem; margin: 4px 0 12px; }
+    .day p { font-size: .9rem; color: var(--ink-soft); }
+    .day::before {
+      content: ""; position: absolute; top: 24px; right: 20px; width: 9px; height: 9px;
+      border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(255,194,14,.2);
+    }
+    @media (max-width: 920px) { .timeline { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .timeline { grid-template-columns: 1fr; } }
+
+    /* ---------- WHO / STATS ---------- */
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .stat { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 26px 24px; }
+    .stat b { font-family: 'Fraunces', serif; font-size: 2.3rem; color: var(--teal); display: block; line-height: 1; }
+    .stat span { font-size: .9rem; color: var(--ink-soft); }
+    .check-list { list-style: none; display: grid; gap: 14px; margin-top: 8px; }
+    .check-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 1rem; color: var(--ink-soft); }
+    .check-list li::before {
+      content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%;
+      background: var(--gold); color: var(--ink); font-weight: 800; font-size: .8rem;
+      display: grid; place-items: center; margin-top: 2px;
+    }
+    @media (max-width: 820px) { .split { grid-template-columns: 1fr; gap: 36px; } }
+
+    /* ---------- CTA / REGISTER ---------- */
+    .cta-band {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+      border-radius: 26px; padding: clamp(40px, 6vw, 70px); text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .cta-band h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); color: var(--ink); }
+    .cta-band p { color: rgba(21,32,43,.78); max-width: 50ch; margin: 16px auto 30px; font-size: 1.08rem; }
+    .cta-band .btn-primary { font-size: 1rem; padding: 15px 30px; }
+    .contact-row { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: center; margin-top: 26px; font-weight: 600; color: var(--ink); }
+    .contact-row a { display: inline-flex; align-items: center; gap: 8px; }
+    .contact-row a:hover { text-decoration: underline; }
+
+    /* ---------- FOOTER ---------- */
+    footer { background: var(--ink); color: rgba(255,255,255,.62); padding: 50px 0 34px; }
+    .foot-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 26px; align-items: flex-start; }
+    footer .brand { color: #fff; }
+    footer .brand small { color: rgba(255,255,255,.55); }
+    .foot-links { display: flex; gap: 26px; flex-wrap: wrap; font-size: .9rem; }
+    .foot-links a:hover { color: #fff; }
+    .foot-base { margin-top: 30px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12); font-size: .82rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">
+        <span class="mark">UI</span>
+        <span>Short Course<small>Universitas Indonesia · FEB</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#who">Who it's for</a>
+        <a href="#register" class="btn btn-gold">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">International Short Course · 2026</span>
+        <h1>Entrepreneurship: <em>Culture-Based Innovation</em> &amp; ASEAN Market Insight</h1>
+        <p class="lede">A five-day immersive program at Universitas Indonesia where global students turn cultural insight into business opportunity — inside one of Southeast Asia's most vibrant economies.</p>
+        <div class="hero-cta">
+          <a href="#register" class="btn btn-primary">Apply for the Program →</a>
+          <a href="#curriculum" class="btn btn-ghost">Explore the Curriculum</a>
+        </div>
+        <div class="pill-row">
+          <span class="pill"><span class="dot"></span>5-Day Intensive</span>
+          <span class="pill"><span class="dot"></span>Credit Transfer Available</span>
+          <span class="pill"><span class="dot"></span>Open to Global Students</span>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <span class="kicker">Program at a glance</span>
+        <h3>Jakarta · June–July 2026</h3>
+        <div class="fact">
+          <span class="ico">🗓️</span>
+          <div><b>June 28 – July 2, 2026</b><span>Five full days of immersive learning</span></div>
+        </div>
+        <div class="fact">
+          <span class="ico">📍</span>
+          <div><b>Universitas Indonesia</b><span>Faculty of Economics &amp; Business, Depok–Jakarta</span></div>
+        </div>
+        <div class="fact">
+          <span class="ico">🎓</span>
+          <div><b>Credit Transfer Option</b><span>Earn recognized academic credit</span></div>
+        </div>
+        <div class="fact">
+          <span class="ico">🌏</span>
+          <div><b>ASEAN Market Focus</b><span>Real exposure to Indonesia's startup ecosystem</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <span>Experiential Learning</span>
+      <span>Case Studies</span>
+      <span>MSME Field Exposure</span>
+      <span>Cross-Cultural Teams</span>
+      <span>Business Pitching</span>
+    </div>
+  </div>
+
+  <!-- ABOUT / HIGHLIGHTS -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the Program</span>
+        <h2>Learn entrepreneurship by living it — not just studying it.</h2>
+        <p>This short course blends classroom frameworks with on-the-ground reality. You'll engage directly with Indonesian MSMEs and the local startup scene, then translate what you learn into a pitched venture idea.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">🛠️</div>
+          <h3>Experiential Workshops</h3>
+          <p>Hands-on sessions and case studies replace passive lectures — you build, test, and iterate on real entrepreneurial problems.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🏪</div>
+          <h3>MSME &amp; Startup Exposure</h3>
+          <p>Get direct access to Indonesia's micro, small &amp; medium enterprises and its fast-growing startup ecosystem.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🤝</div>
+          <h3>Cross-Cultural Collaboration</h3>
+          <p>Work in international teams and sharpen the cultural fluency that modern ASEAN markets demand.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRICULUM -->
+  <section class="curriculum" id="curriculum">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What you'll explore</span>
+        <h2>A curriculum built around culture and commerce.</h2>
+        <p>Four connected pillars take you from understanding local culture to pitching a market-ready idea.</p>
+      </div>
+      <div class="topics">
+        <div class="topic">
+          <span class="num">01</span>
+          <div><b>Culture-Based Innovation</b><p>Discover how local identity, heritage, and community become engines for original business models.</p></div>
+        </div>
+        <div class="topic">
+          <span class="num">02</span>
+          <div><b>ASEAN Market Insight</b><p>Read the signals of Southeast Asia's economy and spot where opportunity is emerging.</p></div>
+        </div>
+        <div class="topic">
+          <span class="num">03</span>
+          <div><b>Entrepreneurship in Practice</b><p>Apply lean tools through workshops and live case studies grounded in real ventures.</p></div>
+        </div>
+        <div class="topic">
+          <span class="num">04</span>
+          <div><b>Business Pitching</b><p>Package your insight into a compelling pitch and present it to peers and practitioners.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">The journey · 5 days</span>
+        <h2>From first principles to final pitch.</h2>
+        <p>A guided arc across the week — June 28 to July 2, 2026.</p>
+      </div>
+      <div class="timeline">
+        <div class="day">
+          <span class="tag">Day 1 · Jun 28</span>
+          <div class="date">Welcome &amp; Foundations</div>
+          <p>Orientation, ASEAN context, and the case for culture-based innovation.</p>
+        </div>
+        <div class="day">
+          <span class="tag">Day 2 · Jun 29</span>
+          <div class="date">Market Insight</div>
+          <p>Decoding Southeast Asian markets and consumer culture.</p>
+        </div>
+        <div class="day">
+          <span class="tag">Day 3 · Jun 30</span>
+          <div class="date">Field Immersion</div>
+          <p>Direct exposure to Indonesian MSMEs and the startup ecosystem.</p>
+        </div>
+        <div class="day">
+          <span class="tag">Day 4 · Jul 1</span>
+          <div class="date">Build &amp; Collaborate</div>
+          <p>Cross-cultural team workshops and venture development.</p>
+        </div>
+        <div class="day">
+          <span class="tag">Day 5 · Jul 2</span>
+          <div class="date">Pitch &amp; Celebrate</div>
+          <p>Final business pitching, feedback, and closing ceremony.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IT'S FOR -->
+  <section id="who" style="background:var(--paper);border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Who should join</span>
+        <h2 style="font-size:clamp(1.8rem,3.2vw,2.5rem);">Made for curious, globally-minded students.</h2>
+        <p style="color:var(--ink-soft);margin:14px 0 22px;">Whether you study business, design, or the social sciences, this course gives you a passport into ASEAN entrepreneurship and a credit-bearing experience you can carry home.</p>
+        <ul class="check-list">
+          <li>Undergraduate &amp; graduate students from any discipline</li>
+          <li>Aspiring founders and innovation enthusiasts</li>
+          <li>Anyone seeking real cross-cultural business exposure</li>
+          <li>Students who want transferable academic credit</li>
+        </ul>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>5</b><span>Days of intensive, hands-on learning</span></div>
+        <div class="stat"><b>4</b><span>Core curriculum pillars</span></div>
+        <div class="stat"><b>1</b><span>Live business pitch you'll deliver</span></div>
+        <div class="stat"><b>∞</b><span>Global connections you'll build</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER / CTA -->
+  <section id="register">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow" style="color:var(--teal-deep);justify-content:center;display:flex;">Seats are limited</span>
+        <h2>Ready to innovate in the heart of ASEAN?</h2>
+        <p>Join global students at Universitas Indonesia this June. Reach out to the FEB International Office to reserve your place or ask any questions.</p>
+        <a href="mailto:international.feb@ui.ac.id?subject=UI%20Short%20Course%20Application%20%E2%80%94%20Entrepreneurship%202026" class="btn btn-primary">Apply via Email →</a>
+        <div class="contact-row">
+          <a href="mailto:international.feb@ui.ac.id">✉️ international.feb@ui.ac.id</a>
+          <a href="tel:+628161876262">📞 +62 816 1876 262</a>
+          <a href="https://www.instagram.com/p/DWi2-Col7-i/" target="_blank" rel="noopener">📷 @feb.ui on Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <a href="#top" class="brand">
+          <span class="mark">UI</span>
+          <span>Short Course<small>Faculty of Economics &amp; Business</small></span>
+        </a>
+        <nav class="foot-links">
+          <a href="#about">About</a>
+          <a href="#curriculum">Curriculum</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#who">Who it's for</a>
+          <a href="#register">Apply</a>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Universitas Indonesia · International Short Course Program.</span>
+        <span>Entrepreneurship: Culture-Based Innovation &amp; ASEAN Market Insight</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

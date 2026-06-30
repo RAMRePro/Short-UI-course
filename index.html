@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UI Short Course — Entrepreneurship: Culture-Based Innovation &amp; ASEAN Market Insight</title>
-  <meta name="description" content="A one-day international short course at Universitas Indonesia on culture-based innovation, ASEAN market insight, and entrepreneurship. June 30, 2026. Credit transfer available." />
+  <title>UI Short Course — Website Prototyping: From Idea to Interactive Design</title>
+  <meta name="description" content="A hands-on one-day UI short course on website prototyping — wireframing, design systems, interactive prototypes in Figma, and usability testing. June 30, 2026. Certificate of completion." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
@@ -90,7 +90,7 @@
     .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 56px; align-items: center; }
     .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); letter-spacing: -.015em; }
     .hero h1 em { font-style: italic; color: var(--teal); }
-    .hero p.lede { font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--ink-soft); margin: 22px 0 30px; max-width: 38ch; }
+    .hero p.lede { font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--ink-soft); margin: 22px 0 30px; max-width: 40ch; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
     .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
     .pill {
@@ -188,6 +188,14 @@
     }
     @media (max-width: 820px) { .split { grid-template-columns: 1fr; gap: 36px; } }
 
+    /* ---------- TOOLS ---------- */
+    .tools { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+    .tool-chip {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+      padding: 10px 16px; font-weight: 600; font-size: .9rem; color: var(--ink-soft);
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+
     /* ---------- CTA / REGISTER ---------- */
     .cta-band {
       background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
@@ -218,14 +226,14 @@
     <div class="wrap nav-inner">
       <a href="#top" class="brand">
         <span class="mark">UI</span>
-        <span>Short Course<small>Universitas Indonesia · FEB</small></span>
+        <span>Short Course<small>User Interface · Prototyping Track</small></span>
       </a>
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#curriculum">Curriculum</a>
         <a href="#schedule">Schedule</a>
         <a href="#who">Who it's for</a>
-        <a href="#register" class="btn btn-gold">Apply Now</a>
+        <a href="#register" class="btn btn-gold">Enroll Now</a>
       </nav>
     </div>
   </header>
@@ -234,38 +242,38 @@
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">International Short Course · 2026</span>
-        <h1>Entrepreneurship: <em>Culture-Based Innovation</em> &amp; ASEAN Market Insight</h1>
-        <p class="lede">A one-day immersive program at Universitas Indonesia where global students turn cultural insight into business opportunity — inside one of Southeast Asia's most vibrant economies.</p>
+        <span class="eyebrow">Hands-On Design Course · 2026</span>
+        <h1>Website Prototyping: <em>From Idea</em> to Interactive Design</h1>
+        <p class="lede">A one-day intensive where you learn to turn a rough concept into a clickable, high-fidelity website prototype — wireframe, design, prototype, and test, all in a single guided studio.</p>
         <div class="hero-cta">
-          <a href="#register" class="btn btn-primary">Apply for the Program →</a>
-          <a href="#curriculum" class="btn btn-ghost">Explore the Curriculum</a>
+          <a href="#register" class="btn btn-primary">Reserve Your Seat →</a>
+          <a href="#curriculum" class="btn btn-ghost">See What You'll Build</a>
         </div>
         <div class="pill-row">
           <span class="pill"><span class="dot"></span>One-Day Intensive</span>
-          <span class="pill"><span class="dot"></span>Credit Transfer Available</span>
-          <span class="pill"><span class="dot"></span>Open to Global Students</span>
+          <span class="pill"><span class="dot"></span>Certificate of Completion</span>
+          <span class="pill"><span class="dot"></span>Beginner-Friendly</span>
         </div>
       </div>
 
       <aside class="hero-card">
-        <span class="kicker">Program at a glance</span>
-        <h3>Jakarta · June 30, 2026</h3>
+        <span class="kicker">Course at a glance</span>
+        <h3>Live Studio · June 30, 2026</h3>
         <div class="fact">
           <span class="ico">🗓️</span>
-          <div><b>Tuesday, June 30, 2026</b><span>One full day of immersive learning</span></div>
+          <div><b>Tuesday, June 30, 2026</b><span>One full day of hands-on prototyping</span></div>
         </div>
         <div class="fact">
-          <span class="ico">📍</span>
-          <div><b>Universitas Indonesia</b><span>Faculty of Economics &amp; Business, Depok–Jakarta</span></div>
+          <span class="ico">💻</span>
+          <div><b>Figma-Based Workshop</b><span>Design &amp; prototype in industry-standard tools</span></div>
         </div>
         <div class="fact">
           <span class="ico">🎓</span>
-          <div><b>Credit Transfer Option</b><span>Earn recognized academic credit</span></div>
+          <div><b>Certificate of Completion</b><span>Plus a finished prototype for your portfolio</span></div>
         </div>
         <div class="fact">
-          <span class="ico">🌏</span>
-          <div><b>ASEAN Market Focus</b><span>Real exposure to Indonesia's startup ecosystem</span></div>
+          <span class="ico">🚀</span>
+          <div><b>Ship a Real Prototype</b><span>Leave with a clickable website you built</span></div>
         </div>
       </aside>
     </div>
@@ -274,11 +282,12 @@
   <!-- STRIP -->
   <div class="strip">
     <div class="wrap">
-      <span>Experiential Learning</span>
-      <span>Case Studies</span>
-      <span>MSME Field Exposure</span>
-      <span>Cross-Cultural Teams</span>
-      <span>Business Pitching</span>
+      <span>Wireframing</span>
+      <span>UI Design Systems</span>
+      <span>Interactive Prototypes</span>
+      <span>Responsive Layouts</span>
+      <span>Usability Testing</span>
+      <span>Developer Handoff</span>
     </div>
   </div>
 
@@ -286,25 +295,25 @@
   <section id="about">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">About the Program</span>
-        <h2>Learn entrepreneurship by living it — not just studying it.</h2>
-        <p>This short course blends classroom frameworks with on-the-ground reality. You'll engage directly with Indonesian MSMEs and the local startup scene, then translate what you learn into a pitched venture idea.</p>
+        <span class="eyebrow">About the Course</span>
+        <h2>Learn prototyping by building a real website — not by watching one.</h2>
+        <p>This short course takes you through the full prototyping workflow: sketch the idea, structure the screens, design the interface, wire up interactions, then test it with real users. You leave with a clickable prototype and a repeatable process.</p>
       </div>
       <div class="cards">
         <article class="card">
-          <div class="emoji">🛠️</div>
-          <h3>Experiential Workshops</h3>
-          <p>Hands-on sessions and case studies replace passive lectures — you build, test, and iterate on real entrepreneurial problems.</p>
+          <div class="emoji">✏️</div>
+          <h3>From Sketch to Screen</h3>
+          <p>Start with paper and low-fidelity wireframes, then level up to polished, high-fidelity UI — understanding every step of the jump.</p>
         </article>
         <article class="card">
-          <div class="emoji">🏪</div>
-          <h3>MSME &amp; Startup Exposure</h3>
-          <p>Get direct access to Indonesia's micro, small &amp; medium enterprises and its fast-growing startup ecosystem.</p>
+          <div class="emoji">🧩</div>
+          <h3>Reusable Design Systems</h3>
+          <p>Build components, styles, and tokens so your prototype stays consistent and scales like a real product team's would.</p>
         </article>
         <article class="card">
-          <div class="emoji">🤝</div>
-          <h3>Cross-Cultural Collaboration</h3>
-          <p>Work in international teams and sharpen the cultural fluency that modern ASEAN markets demand.</p>
+          <div class="emoji">🖱️</div>
+          <h3>Make It Clickable</h3>
+          <p>Add flows, transitions, and micro-interactions so stakeholders can actually use your prototype — not just look at it.</p>
         </article>
       </div>
     </div>
@@ -315,25 +324,25 @@
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">What you'll explore</span>
-        <h2>A curriculum built around culture and commerce.</h2>
-        <p>Four connected pillars take you from understanding local culture to pitching a market-ready idea.</p>
+        <h2>A curriculum built around the prototyping workflow.</h2>
+        <p>Four connected stages take you from a blank canvas to a tested, hand-off-ready website prototype.</p>
       </div>
       <div class="topics">
         <div class="topic">
           <span class="num">01</span>
-          <div><b>Culture-Based Innovation</b><p>Discover how local identity, heritage, and community become engines for original business models.</p></div>
+          <div><b>UX Foundations &amp; Wireframing</b><p>Map user flows, structure information, and sketch low-fidelity wireframes that get the layout right first.</p></div>
         </div>
         <div class="topic">
           <span class="num">02</span>
-          <div><b>ASEAN Market Insight</b><p>Read the signals of Southeast Asia's economy and spot where opportunity is emerging.</p></div>
+          <div><b>UI Design &amp; Components</b><p>Apply color, type, spacing, and reusable components to turn wireframes into a polished interface.</p></div>
         </div>
         <div class="topic">
           <span class="num">03</span>
-          <div><b>Entrepreneurship in Practice</b><p>Apply lean tools through workshops and live case studies grounded in real ventures.</p></div>
+          <div><b>Interactive Prototyping</b><p>Connect screens with flows, states, and animated transitions to create a clickable, lifelike prototype.</p></div>
         </div>
         <div class="topic">
           <span class="num">04</span>
-          <div><b>Business Pitching</b><p>Package your insight into a compelling pitch and present it to peers and practitioners.</p></div>
+          <div><b>Usability Testing &amp; Handoff</b><p>Test your prototype with users, refine from feedback, and prepare clean specs for developer handoff.</p></div>
         </div>
       </div>
     </div>
@@ -344,34 +353,34 @@
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">The journey · one day</span>
-        <h2>From first principles to final pitch.</h2>
+        <h2>From blank canvas to clickable prototype.</h2>
         <p>A guided arc across a single day — Tuesday, June 30, 2026.</p>
       </div>
       <div class="timeline">
         <div class="day">
           <span class="tag">09:00</span>
-          <div class="date">Welcome &amp; Foundations</div>
-          <p>Orientation, ASEAN context, and the case for culture-based innovation.</p>
+          <div class="date">Welcome &amp; UX Basics</div>
+          <p>Orientation, prototyping mindset, and mapping your project's user flow.</p>
         </div>
         <div class="day">
           <span class="tag">10:30</span>
-          <div class="date">Market Insight</div>
-          <p>Decoding Southeast Asian markets and consumer culture.</p>
+          <div class="date">Wireframe the Layout</div>
+          <p>Build low-fidelity wireframes and lock in structure before visuals.</p>
         </div>
         <div class="day">
           <span class="tag">13:00</span>
-          <div class="date">Field Immersion</div>
-          <p>Direct exposure to Indonesian MSMEs and the startup ecosystem.</p>
+          <div class="date">Design the UI</div>
+          <p>Style, color, type, and reusable components in Figma.</p>
         </div>
         <div class="day">
           <span class="tag">14:30</span>
-          <div class="date">Build &amp; Collaborate</div>
-          <p>Cross-cultural team workshops and venture development.</p>
+          <div class="date">Add Interactions</div>
+          <p>Wire up flows, states, and transitions into a clickable prototype.</p>
         </div>
         <div class="day">
           <span class="tag">16:00</span>
-          <div class="date">Pitch &amp; Celebrate</div>
-          <p>Final business pitching, feedback, and closing ceremony.</p>
+          <div class="date">Test &amp; Hand Off</div>
+          <p>Run a quick usability test, refine, and prep developer handoff.</p>
         </div>
       </div>
     </div>
@@ -382,20 +391,26 @@
     <div class="wrap split">
       <div>
         <span class="eyebrow">Who should join</span>
-        <h2 style="font-size:clamp(1.8rem,3.2vw,2.5rem);">Made for curious, globally-minded students.</h2>
-        <p style="color:var(--ink-soft);margin:14px 0 22px;">Whether you study business, design, or the social sciences, this course gives you a passport into ASEAN entrepreneurship and a credit-bearing experience you can carry home.</p>
+        <h2 style="font-size:clamp(1.8rem,3.2vw,2.5rem);">Made for anyone who wants to design real interfaces.</h2>
+        <p style="color:var(--ink-soft);margin:14px 0 22px;">No prior design experience required — just curiosity. You'll walk out with a portfolio-ready prototype and a workflow you can reuse on every future project.</p>
         <ul class="check-list">
-          <li>Undergraduate &amp; graduate students from any discipline</li>
-          <li>Aspiring founders and innovation enthusiasts</li>
-          <li>Anyone seeking real cross-cultural business exposure</li>
-          <li>Students who want transferable academic credit</li>
+          <li>Students &amp; career-switchers exploring UI/UX design</li>
+          <li>Developers who want to design and prototype their own ideas</li>
+          <li>Founders building an MVP or pitching a product</li>
+          <li>Anyone who wants a hands-on intro to Figma &amp; prototyping</li>
         </ul>
+        <div class="tools">
+          <span class="tool-chip">🎨 Figma</span>
+          <span class="tool-chip">📐 Wireframing</span>
+          <span class="tool-chip">🧩 Components</span>
+          <span class="tool-chip">🔁 Prototyping</span>
+        </div>
       </div>
       <div class="stats">
-        <div class="stat"><b>5</b><span>Sessions in one intensive day</span></div>
-        <div class="stat"><b>4</b><span>Core curriculum pillars</span></div>
-        <div class="stat"><b>1</b><span>Live business pitch you'll deliver</span></div>
-        <div class="stat"><b>∞</b><span>Global connections you'll build</span></div>
+        <div class="stat"><b>5</b><span>Hands-on sessions in one day</span></div>
+        <div class="stat"><b>4</b><span>Stages of the prototyping workflow</span></div>
+        <div class="stat"><b>1</b><span>Clickable prototype you'll ship</span></div>
+        <div class="stat"><b>0</b><span>Prerequisites — beginners welcome</span></div>
       </div>
     </div>
   </section>
@@ -405,13 +420,12 @@
     <div class="wrap">
       <div class="cta-band">
         <span class="eyebrow" style="color:var(--teal-deep);justify-content:center;display:flex;">Seats are limited</span>
-        <h2>Ready to innovate in the heart of ASEAN?</h2>
-        <p>Join global students at Universitas Indonesia this June. Reach out to the FEB International Office to reserve your place or ask any questions.</p>
-        <a href="mailto:international.feb@ui.ac.id?subject=UI%20Short%20Course%20Application%20%E2%80%94%20Entrepreneurship%202026" class="btn btn-primary">Apply via Email →</a>
+        <h2>Ready to prototype your first website?</h2>
+        <p>Join us for a single focused day and leave with a clickable prototype you designed yourself. Reserve your seat or ask us anything.</p>
+        <a href="mailto:hello@uishortcourse.com?subject=Enrollment%20%E2%80%94%20Website%20Prototyping%20Short%20Course" class="btn btn-primary">Reserve Your Seat →</a>
         <div class="contact-row">
-          <a href="mailto:international.feb@ui.ac.id">✉️ international.feb@ui.ac.id</a>
-          <a href="tel:+628161876262">📞 +62 816 1876 262</a>
-          <a href="https://www.instagram.com/p/DWi2-Col7-i/" target="_blank" rel="noopener">📷 @feb.ui on Instagram</a>
+          <a href="mailto:hello@uishortcourse.com">✉️ hello@uishortcourse.com</a>
+          <a href="#top">🌐 uishortcourse.com</a>
         </div>
       </div>
     </div>
@@ -423,19 +437,19 @@
       <div class="foot-grid">
         <a href="#top" class="brand">
           <span class="mark">UI</span>
-          <span>Short Course<small>Faculty of Economics &amp; Business</small></span>
+          <span>Short Course<small>User Interface · Prototyping Track</small></span>
         </a>
         <nav class="foot-links">
           <a href="#about">About</a>
           <a href="#curriculum">Curriculum</a>
           <a href="#schedule">Schedule</a>
           <a href="#who">Who it's for</a>
-          <a href="#register">Apply</a>
+          <a href="#register">Enroll</a>
         </nav>
       </div>
       <div class="foot-base">
-        <span>© 2026 Universitas Indonesia · International Short Course Program.</span>
-        <span>Entrepreneurship: Culture-Based Innovation &amp; ASEAN Market Insight</span>
+        <span>© 2026 UI Short Course · Website Prototyping Program.</span>
+        <span>Website Prototyping: From Idea to Interactive Design</span>
       </div>
     </div>
   </footer>

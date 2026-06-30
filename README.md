@@ -2,7 +2,7 @@
 
 Landing page for the **Universitas Indonesia Short Course on Entrepreneurship: Culture-Based Innovation & ASEAN Market Insight**.
 
-A 5-day international short course (June 28 – July 2, 2026) at Universitas Indonesia, Faculty of Economics & Business — featuring experiential workshops, direct exposure to Indonesian MSMEs and the startup ecosystem, cross-cultural collaboration, and business pitching. Credit transfer available; open to global students.
+A one-day international short course (June 30, 2026) at Universitas Indonesia, Faculty of Economics & Business — featuring experiential workshops, direct exposure to Indonesian MSMEs and the startup ecosystem, cross-cultural collaboration, and business pitching. Credit transfer available; open to global students.
 
 ## View
 
